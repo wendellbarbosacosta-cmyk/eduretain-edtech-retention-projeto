@@ -116,6 +116,7 @@ python pipeline_edtech_retention_analytics.py
 
 **Wendell Barbosa Costa**  
 Data Analyst 
+
 GitHub: [@wendellbarbosacosta-cmyk](https://github.com/wendellbarbosacosta-cmyk)
 
 ---
