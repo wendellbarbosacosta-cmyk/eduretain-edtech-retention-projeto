@@ -115,10 +115,8 @@ python pipeline_edtech_retention_analytics.py
 ## Autor
 
 **Wendell Barbosa Costa**  
-Data Analyst 
-
+Data Analyst  
 GitHub: [@wendellbarbosacosta-cmyk](https://github.com/wendellbarbosacosta-cmyk)
-
 ---
 
 ## Auditoria e Certificação Técnica (17/12/2026)
